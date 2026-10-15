@@ -41,4 +41,4 @@ Whether you're a beginner learning React Native or an experienced developer look
 
 You don't need to build an entire application to contribute. A small component, a useful animation, a clear tutorial, or a fix to an existing example can help another developer.
 
-Start with the [[Contributing Guidelines](https://chatgpt.com/blob/main/CONTRIBUTING.md)](../blob/main/CONTRIBUTING.md) and browse the repository's open issues to find something you can work on.
+Start with the [[Contributing Guidelines](/CONTRIBUTING.md)](https://github.com/nikholt1/React-Native-Starterpack?tab=contributing-ov-file) and browse the repository's open issues to find something you can work on.
